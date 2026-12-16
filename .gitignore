@@ -1,0 +1,4 @@
+.venv/
+rental.db
+__pycache__/
+.env
